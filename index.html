@@ -3,25 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valentine's Day Website</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Valentine's Day Proposal</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ff99cc, #ffccff);
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: #333;
+        }
+        .gallery img {
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+        .btn {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .yes-btn {
+            background-color: #ff4d4d;
+            color: white;
+        }
+        .no-btn {
+            background-color: #4d88ff;
+            color: white;
+        }
+        .yes-btn:hover {
+            background-color: #ff6666;
+        }
+        .no-btn:hover {
+            background-color: #66a3ff;
+        }
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Happy Valentine's Day!</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Welcome to Our Valentine's Day Celebration</h2>
-            <p>Join us for a special day filled with love and joy!</p>
-        </section>
-        <section>
-            <h2>Our Story</h2>
-            <p>This is the beginning of our wonderful love story...</p>
-        </section>
-        <footer>
-            <p>&copy; 2026 Valentine's Day Celebration</p>
-        </footer>
-    </main>
+    <h1>Will you be my Valentine?</h1>
+    <div class="gallery">
+        <img src="image1.jpg" alt="Photo 1">
+        <img src="image2.jpg" alt="Photo 2">
+        <img src="image3.jpg" alt="Photo 3">
+    </div>
+    <button class="btn yes-btn">Yes</button>
+    <button class="btn no-btn">No</button>
+    <div class="heart">❤️</div>
 </body>
 </html>
